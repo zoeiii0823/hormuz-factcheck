@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
@@ -18,6 +18,16 @@
       <nav class="site-nav">
         <a href="index.html">首页</a>
         <a href="reuters.html" class="active">Reuters 核查</a>
+        <details class="nav-dropdown section-active">
+          <summary class="nav-parent">Reuters 目录</summary>
+          <div class="nav-submenu">
+            <a href="#chart">图表与数据链</a>
+            <a href="#policy">政策与话语</a>
+            <a href="#resilience">能源韧性</a>
+            <a href="#supply">供应与进口</a>
+            <a href="#resources">资源边界</a>
+          </div>
+        </details>
         <a href="crisisgroup.html">Crisis Group 核查</a>
         <details class="nav-dropdown">
           <summary class="nav-parent">拓展子页面</summary>
@@ -271,6 +281,7 @@
       </section>
     </main>
   </div>
+  <button class="back-to-top" type="button" aria-label="回到页面顶部">回到顶部</button>
   <script src="reuters-report-content.js"></script>
   <script src="script.js"></script>
 </body>

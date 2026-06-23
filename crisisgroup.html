@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
@@ -19,6 +19,16 @@
         <a href="index.html">首页</a>
         <a href="reuters.html">Reuters 核查</a>
         <a href="crisisgroup.html" class="active">Crisis Group 核查</a>
+        <details class="nav-dropdown section-active">
+          <summary class="nav-parent">Crisis 目录</summary>
+          <div class="nav-submenu">
+            <a href="#audit-table-title">核查总表</a>
+            <a href="#case-flows">第一部分</a>
+            <a href="#case-fees">第二部分</a>
+            <a href="#case-blockade-map">第三部分</a>
+            <a href="#case-photo">第四部分</a>
+          </div>
+        </details>
         <details class="nav-dropdown">
           <summary class="nav-parent">拓展子页面</summary>
           <div class="nav-submenu">
@@ -283,6 +293,7 @@
       </section>
     </main>
   </div>
+  <button class="back-to-top" type="button" aria-label="回到页面顶部">回到顶部</button>
   <script src="crisis-report-content.js"></script>
   <script src="script.js"></script>
 </body>

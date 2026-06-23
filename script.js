@@ -6,10 +6,25 @@ const introTarget = document.querySelector(".globe-target");
 const heroMap = document.querySelector("#hero-map");
 const zoomToggle = document.querySelector(".zoom-toggle");
 const zoomDemoCard = document.querySelector(".zoom-demo-card");
+const backToTopButton = document.querySelector(".back-to-top");
 
 if (toggle && nav) {
   toggle.addEventListener("click", () => {
     nav.classList.toggle("open");
+  });
+}
+
+function updateBackToTopVisibility() {
+  if (!backToTopButton) {
+    return;
+  }
+
+  backToTopButton.classList.toggle("is-visible", window.scrollY > 320);
+}
+
+if (backToTopButton) {
+  backToTopButton.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
   });
 }
 
@@ -24,8 +39,11 @@ function updateHeaderVisibility() {
 }
 
 updateHeaderVisibility();
+updateBackToTopVisibility();
 window.addEventListener("scroll", updateHeaderVisibility, { passive: true });
 window.addEventListener("resize", updateHeaderVisibility);
+window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+window.addEventListener("resize", updateBackToTopVisibility);
 
 if (document.body.classList.contains("home-page") && openingScene && introTarget && heroMap) {
   document.documentElement.classList.add("intro-locked");
