@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数据与下载</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell inner-page">
+    <header class="site-header">
+      <a class="brand" href="index.html">Hormuz Fact Check</a>
+      <button class="nav-toggle" type="button" aria-label="切换导航">菜单</button>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="reuters.html">Reuters 核查</a>
+        <a href="crisisgroup.html">Crisis Group 核查</a>
+        <details class="nav-dropdown">
+          <summary class="nav-parent">拓展子页面</summary>
+          <div class="nav-submenu">
+            <a href="iran-damage.html">伊朗战争受损问题</a>
+            <a href="negotiations.html">美伊谈判历史线</a>
+          </div>
+        </details>
+        <a href="data.html" class="active">数据与下载</a>
+        <a href="about.html">关于</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <p class="eyebrow">数据页</p>
+        <h1>数据整理与下载</h1>
+        <p>这一页整理了事实核查中引用的资料和数据，也收录了“霍尔木兹海峡”关键词的微博帖子样本，可供浏览与下载。</p>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <h2>推荐使用的数据来源</h2>
+        </div>
+        <div class="three-col-grid">
+          <article class="card">
+            <h3>能源</h3>
+            <ul class="clean-list">
+              <li>EIA：全球原油与海运通道背景资料</li>
+              <li>IEA：石油市场与库存变化</li>
+              <li>JODI：产量、消费和库存月度数据</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>贸易</h3>
+            <ul class="clean-list">
+              <li>UN Comtrade：原油、成品油、化肥进出口</li>
+              <li>世界银行：宏观经济与物流环境</li>
+              <li>IMF：风险传导与地区脆弱性</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>航运</h3>
+            <ul class="clean-list">
+              <li>MarineTraffic：航线与到港动态</li>
+              <li>Lloyd's List：保险与战争风险</li>
+              <li>各国海事通告：临时管制与安全提示</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block social-data-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">关键词采集数据</p>
+            <h2>“霍尔木兹海峡”微博帖子文本</h2>
+          </div>
+          <p class="section-note">共 107 条｜字段保留：作者、发布时间、发布来源、帖子正文</p>
+        </div>
+        <div class="social-data-panel">
+          <div class="social-data-toolbar">
+            <p>以下为关键词检索得到的微博帖子文本滚动浏览。</p>
+            <label class="weibo-search">
+              <span>筛选</span>
+              <input id="weibo-post-filter" type="search" placeholder="搜索作者、时间或正文">
+            </label>
+          </div>
+          <div id="weibo-post-count" class="weibo-post-count" aria-live="polite"></div>
+          <div id="weibo-post-list" class="weibo-post-list" role="group" aria-label="微博帖子文本滚动浏览"></div>
+        </div>
+      </section>
+
+      <section class="section-block compact-block">
+        <div class="section-heading">
+          <h2>下载附件</h2>
+        </div>
+        <div class="download-stack">
+          <div class="download-card">
+            <div>
+              <strong>核查所用数据压缩包</strong>
+              <p>包含核查过程中使用的数据文件，便于统一保存与复查。</p>
+            </div>
+            <a class="button primary" href="data/查验中用到的数据.zip" download="查验中用到的数据.zip">下载 ZIP</a>
+          </div>
+          <div class="download-card">
+            <div>
+              <strong>霍尔木兹海峡微博帖子数据</strong>
+              <p>用户提供的关键词爬取原始表，共 107 条帖子记录。</p>
+            </div>
+            <a class="button primary" href="data/霍尔木兹海峡_微博帖子数据.xlsx" download="霍尔木兹海峡_微博帖子数据.xlsx">下载 XLSX</a>
+          </div>
+          <div class="download-card">
+            <div>
+              <strong>相关参考链接汇总</strong>
+              <p>核查报告中使用的网址内容与印证材料汇总。</p>
+            </div>
+            <a class="button primary" href="data/事实核查报告_网址内容与印证汇总_完整版.xlsx" download="事实核查报告_网址内容与印证汇总_完整版.xlsx">下载 XLSX</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <script src="data/weibo-hormuz-posts.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

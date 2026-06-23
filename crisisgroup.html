@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International Crisis Group 核查</title>
+  <meta name="description" content="根据项目核查报告整理的 International Crisis Group《The State of the Strait: The Role of Hormuz in the Middle East War So Far》核查表。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell inner-page crisis-audit-page">
+    <header class="site-header">
+      <a class="brand" href="index.html">Hormuz Fact Check</a>
+      <button class="nav-toggle" type="button" aria-label="切换导航">菜单</button>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="reuters.html">Reuters 核查</a>
+        <a href="crisisgroup.html" class="active">Crisis Group 核查</a>
+        <details class="nav-dropdown">
+          <summary class="nav-parent">拓展子页面</summary>
+          <div class="nav-submenu">
+            <a href="iran-damage.html">伊朗战争受损问题</a>
+            <a href="negotiations.html">美伊谈判历史线</a>
+          </div>
+        </details>
+        <a href="data.html">数据与下载</a>
+        <a href="about.html">关于</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro crisis-intro">
+        <h1>The State of the Strait: The Role of Hormuz in the Middle East War So Far</h1>
+        <p>国际危机组织这篇文章讨论了霍尔木兹海峡在美伊冲突中的战略作用和全球经济影响角色。核查重点是判断该作品在数据引用、事实表述和可视化解释方面是否存在错误、夸大或证据不足的问题，并进一步分析其是否准确呈现了霍尔木兹海峡危机对全球能源供应、粮食安全、航运秩序与国际航行自由的实际影响。</p>
+        <div class="crisis-intro-actions">
+          <a class="button secondary" href="https://www.crisisgroup.org/visual-explainers/hormuz/?utm" target="_blank" rel="noreferrer">打开 International Crisis Group 原文 ↗</a>
+          <a class="button primary" href="data/crisisgroup-fact-check-report.pdf" download="关于The State of the Strait的核查.pdf">下载核查报告 PDF ↓</a>
+        </div>
+      </section>
+
+      <section class="crisis-table-section" aria-labelledby="audit-table-title">
+        <div class="section-heading">
+          <p class="eyebrow">核查总表</p>
+          <h2 id="audit-table-title">按报告部分浏览核查对象</h2>
+        </div>
+        <div class="table-wrapper crisis-table-wrap">
+          <table class="crisis-audit-table">
+            <thead>
+              <tr><th scope="col">部分</th><th scope="col">核查对象</th><th scope="col">报告结论</th><th scope="col">主要资料来源</th></tr>
+            </thead>
+            <tbody>
+              <tr class="crisis-group-row"><th scope="colgroup" colspan="4">第一部分 · More Than Energy Moves Through Hormuz</th></tr>
+              <tr><td>01</td><td><button class="audit-row-trigger" type="button" data-target="case-flows">海峡运输比例、船舶滞留与过境量</button></td><td><span class="audit-mark mark-mostly">部分成立，需标注口径</span></td><td>UNCTAD、IEA、IMO、Kpler/CNN</td></tr>
+              <tr><td>02</td><td><button class="audit-row-trigger" type="button" data-target="case-pipelines">沙特、阿联酋、伊拉克替代管道</button></td><td><span class="audit-mark mark-concern">误导性表述</span></td><td>IEA、Reuters</td></tr>
+              <tr><td>03</td><td><button class="audit-row-trigger" type="button" data-target="case-food">粮食、化肥、硫磺、氦气与厄尔尼诺风险</button></td><td><span class="audit-mark mark-mostly">部分成立，部分数据待说明</span></td><td>FAO、IFPRI、USGS、世界银行</td></tr>
+              <tr class="crisis-group-row"><th scope="colgroup" colspan="4">第二部分 · Sovereignty by Shipping Lane</th></tr>
+              <tr><td>04</td><td><button class="audit-row-trigger" type="button" data-target="case-fees">Hormuz Safe、PGSA、分级通行与收费</button></td><td><span class="audit-mark mark-concern">多处需降格表述</span></td><td>Splash、Argus、Reuters、AP</td></tr>
+              <tr class="crisis-group-row"><th scope="colgroup" colspan="4">第三部分 · Battling Blockades and Competing Corridors</th></tr>
+              <tr><td>05</td><td><button class="audit-row-trigger" type="button" data-target="case-blockade-map">伊朗港口与美国封锁线地图</button></td><td><span class="audit-mark mark-mostly">基础地理基本属实</span></td><td>公开地图、多源交叉验证</td></tr>
+              <tr><td>06</td><td><button class="audit-row-trigger" type="button" data-target="case-34-tankers">34 艘伊朗关联油轮穿越封锁线</button></td><td><span class="audit-mark mark-mostly">数据基本可信，透明度不足</span></td><td>Vortexa、Financial Times、Reuters</td></tr>
+              <tr><td>07</td><td><button class="audit-row-trigger" type="button" data-target="case-kharg">哈尔格岛卫星图与“正在装载的油轮”</button></td><td><span class="audit-mark mark-mostly">地点属实，状态待辅助证据</span></td><td>Copernicus Sentinel-1、MarineTraffic</td></tr>
+              <tr><td>08</td><td><button class="audit-row-trigger" type="button" data-target="case-oil-chart">“Iran’s Oil on the Water”折线图</button></td><td><span class="audit-mark mark-concern">结论有据，视觉与口径需补充</span></td><td>Vortexa</td></tr>
+              <tr><td>09</td><td><button class="audit-row-trigger" type="button" data-target="case-oil-stock">伊朗海上原油与凝析油库存规模</button></td><td><span class="audit-mark mark-mostly">基本属实，存在估算不确定性</span></td><td>Vortexa、Kpler</td></tr>
+              <tr><td>10</td><td><button class="audit-row-trigger" type="button" data-target="case-seizures">美伊相互扣押船只</button></td><td><span class="audit-mark mark-mostly">总体基本属实，措辞强化</span></td><td>Reuters、CENTCOM、Al Jazeera 等</td></tr>
+              <tr><td>11</td><td><button class="audit-row-trigger" type="button" data-target="case-ankara">安卡拉的土耳其海峡收费，与伊朗标准比较</button></td><td><span class="audit-mark mark-concern">比较存在跨场景错误</span></td><td>安卡拉报告、土耳其外交部</td></tr>
+              <tr class="crisis-group-row"><th scope="colgroup" colspan="4">第四部分 · A Different Proliferation Problem</th></tr>
+              <tr><td>12</td><td><button class="audit-row-trigger" type="button" data-target="case-photo">穆桑达姆照片版权与“通过海峡”标注</button></td><td><span class="audit-mark mark-false">图片来源与图注不符</span></td><td>Breitbart、反向图片溯源</td></tr>
+              <tr><td>13</td><td><button class="audit-row-trigger" type="button" data-target="case-hypothesis">丹麦、直布罗陀、曼德海峡收费情景</button></td><td><span class="audit-mark mark-concern">理论假设，易误导传播</span></td><td>《联合国海洋法公约》</td></tr>
+              <tr><td>14</td><td><button class="audit-row-trigger" type="button" data-target="case-inflation">“4 月通胀 67%，数百万人失业”</button></td><td><span class="audit-mark mark-mostly">基本成立，缺少口径与定量支撑</span></td><td>伊朗统计资料、UNDP、世界银行</td></tr>
+              <tr><td>15</td><td><button class="audit-row-trigger" type="button" data-target="case-grain">俄罗斯、哈萨克斯坦经里海和铁路向伊朗运粮</button></td><td><span class="audit-mark mark-mostly">基本成立 / 基本无误</span></td><td>哈萨克斯坦铁路、行业航运资料</td></tr>
+              <tr><td>16</td><td><button class="audit-row-trigger" type="button" data-target="case-cable">伊朗发布海底电缆地图并提出收费</button></td><td><span class="audit-mark mark-mostly">基本成立</span></td><td>塔斯尼姆通讯社、公开报道</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="crisis-details" aria-label="核查过程">
+        <details class="crisis-case" id="case-flows">
+          <summary><span>01</span><strong>海峡运输比例、船舶滞留与过境量</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“Flows through the Strait of Hormuz account for one quarter of the crude oil, one fifth of the liquefied natural gas, one-third of the fertiliser, half of the sulfur and one-third of the helium.”</p><b>翻译</b><p>霍尔木兹海峡运输量约占全球海运原油四分之一、LNG 五分之一、化肥三分之一、硫磺一半与氦气三分之一。</p></div>
+            <p><b>核查过程：</b>UNCTAD《Strait of Hormuz Disruptions》引用 Clarksons Research 的冲突前估算，可支持原油、LNG 与化肥等主要比例。硫磺的相关资料需注意是否把阿曼货物计入霍尔木兹航线；“全球三分之一氦经海峡”则缺乏直接运输数据，现有 USGS 数据更能支持“卡塔尔 2025 年氦气产量约占全球三分之一”。</p>
+            <p>IMO 2026 年 4 月 24 日称约 2 万名海员、约 1600 艘船滞留波斯湾，基本物资有短缺风险；但“remain stranded”应标注时间。关于“3000 艘降至 191 艘”，CNN 对 Kpler 的报道可追溯该数字，但原始逐船数据未公开；IMO 的综合平均图表与 191 并不一致。</p>
+            <div class="report-visuals report-visuals-four" role="group" aria-label="海峡运输核查图像材料">
+              <figure class="report-visual"><img src="image/crisis-report/image1.png" alt="原文海峡运输比例文字截图"><figcaption>原文：运输比例表述。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image2.png" alt="霍尔木兹航运与封锁区域图"><figcaption>资料：海峡航运示意图。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image3.png" alt="霍尔木兹航运与封锁区域原文图"><figcaption>原文：霍尔木兹航运与封锁区域图。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image4.png" alt="地图图像溯源分析截图"><figcaption>资料：地图图像溯源材料。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>主要运输重要性有依据；氦气比例、船舶过境精确值与“armada”表述应补来源、时间与统计口径。</p>
+            <p class="report-source">报告资料：CFR、UNCTAD / Clarksons Research、IEA、IMO、Kpler/CNN、USGS、S&amp;P Global。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-pipelines">
+          <summary><span>02</span><strong>沙特、阿联酋、伊拉克替代管道</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“Together, they can accommodate approximately half of what typically crossed through Hormuz.”</p><b>翻译</b><p>三条管道合计大约可以承载通常经霍尔木兹海峡运输量的一半。</p></div>
+            <p><b>核查过程：</b>沙特东西向管道的 700 万桶/日产能并未在该水平上持续测试，实际可用的富余能力更接近 300 万至 500 万桶/日；阿联酋哈布尚—富查伊拉管道平时已外运约 110 万桶/日，新增腾挪空间约 70 万桶/日。基尔库克—杰伊汉管道并非只是“低于产能运行”，报告援引资料显示其曾长期停运、后续恢复量约 17 万至 50 万桶/日，受安全、供给与区域政治等多重因素影响。</p>
+            <p>以报告采用的当前数据加总，三条管道约 700 万桶/日；IEA 统计 2025 年霍尔木兹日均通过约 1987 万桶油品。IEA 估计沙特与阿联酋实际可绕行能力约 350 万至 550 万桶/日，占全部油品流量约 18%—28%。关于泵站遇袭，沙特官方确认损失约 70 万桶/日，但未在声明中明确点名袭击者。</p>
+            <div class="report-visuals report-visuals-two" role="group" aria-label="替代管道核查图像材料">
+              <figure class="report-visual"><img src="image/crisis-report/image5.png" alt="IEA报告中替代管道示意图"><figcaption>IEA报告中替代管道示意图。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>“可替代约一半”属于误导性表述；应分别呈现名义产能、可持续能力和实际可绕行能力。</p>
+            <p class="report-source">报告资料：IEA、Reuters、沙特官方与相关管道资料。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-food">
+          <summary><span>03</span><strong>粮食、化肥、硫磺、氦气与厄尔尼诺风险</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>主要粮食和油籽生产国将难以替代海湾化肥；4 月上半月全球尿素价格上涨约 40%；摩洛哥拥有全球最多四分之三的磷酸盐储量，卡塔尔向东亚供应大量氦气。</p><b>翻译</b><p>海峡受阻会通过化肥、硫磺、氦气与农业投入品影响粮食生产。</p></div>
+            <p><b>核查过程：</b>IFPRI 数据显示，2023—2025 年海湾国家约占全球尿素出口 36%，巴西、澳大利亚、美国是主要进口方；孟加拉国也存在来自海湾的化肥采购安排。短期内难以以相同成本、运力和交货周期完全替代，但各国确实在寻找替代路径和供应商，因此“很难找到替代来源”应加限定。</p>
+            <p>尿素上涨趋势有依据，但“全球尿素价格上涨 40%”未能获得独立复核，且不存在单一全球价格。摩洛哥及西撒哈拉约占全球磷矿储量 70%—73%更准确；卡塔尔氦气生产占全球约三分之一不等于霍尔木兹运输氦气占全球三分之一。原图还应解释“Gulf countries”的范围与“kg N/ha 农作地”的指标定义，并更清晰突出苏丹。</p>
+            <div class="report-visuals report-visuals-four" role="group" aria-label="化肥与粮食风险核查材料">
+              <figure class="report-visual"><img src="image/crisis-report/image6.png" alt="海湾化肥贸易影响图表"><figcaption>资料：化肥贸易结构资料。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image7.png" alt="尿素价格资料截图"><figcaption>资料：尿素价格相关资料。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image8.png" alt="粮食供应风险世界地图"><figcaption>资料：粮食供应风险地图。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image9.png" alt="主要粮食油籽生产国地图"><figcaption>资料：主要生产国位置图。</figcaption></figure>
+              <figure class="report-visual wide"><img src="image/crisis-report/image10.png" alt="修改后的化肥中断暴露度图"><figcaption>修改图示：化肥中断暴露度图。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>供应链风险方向成立，但若干比例、价格与指标需要补足定义、来源和时间范围。</p>
+            <p class="report-source">报告资料：FAO、FAOSTAT、IFPRI、USGS、世界银行、台湾经济部与相关公开报道。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-fees">
+          <summary><span>04</span><strong>Hormuz Safe、PGSA、分级通行与收费</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>5 月 18 日推出 Hormuz Safe 与 PGSA；5 月第三周实施分级通行；特定船只每艘最高收费 15 万美元，部分满载油轮每桶收费 1 美元。</p><b>翻译</b><p>伊朗将临时管制转为保险、机构、分级与收费体系。</p></div>
+            <p><b>核查过程：</b>Splash 与 Argus 可支持 Hormuz Safe 被提出或报道为海运保险与责任凭证模式，但公开资料不足以证明购买数量、实际收费或理赔。PGSA 的账号启用、机构正式化和被美国制裁分别出现在 5 月 18、20、27 日等不同节点，不能写成同一天全部完成。</p>
+            <p>Reuters 的多源调查支持存在多层审批机制，但并非伊朗公开发布的固定级别价目表；“upwards of $150,000”不是“最高 15 万美元”，金额和付款方式也无法独立核实。AP 所称每桶 1 美元是基于一艘 200 万桶油轮收取 200 万美元的数学示例，不是实际收费的独立确认。</p>
+            <p class="report-verdict"><b>报告结论：</b>相关机制有报道基础，但费用、日期和等级均应降格为“媒体/行业报告的估算或传闻”，不能写成确定制度事实。</p>
+            <p class="report-source">报告资料：Splash、Argus、华盛顿近东政策研究所、美国财政部、Reuters、AP。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-blockade-map">
+          <summary><span>05</span><strong>伊朗港口与美国封锁线地图</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“The U.S. initiated a blockade of Iran's southern coast on 13 April.” 地图以粉色虚线标注 U.S. blockade，并以不同颜色圆点表示货物流经港口。</p><b>翻译</b><p>美国自 4 月 13 日起封锁伊朗南部海岸，地图展示封锁线与货运港口。</p></div>
+            <p><b>核查过程：</b>报告以地理定位、反向图片检索和多源交叉验证核对。国家位置、海岸线与主要海域的基础地理信息大体准确；但粉色虚线没有官方坐标或公开地图来源，只能视为解释性示意线。港口圆点没有具体港口名与颜色图例，无法独立复核。</p>
+            <div class="report-visuals report-visuals-two" role="group" aria-label="封锁线地图核查材料">
+              <figure class="report-visual"><img src="image/crisis-report/image12.png" alt="Vortexa 航运地图截图"><figcaption>资料：与封锁线位置相近的航运地图。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image13.png" alt="地图工具来源说明截图"><figcaption>资料：地图工具来源说明。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>基础地理信息基本属实；封锁线与港口标记存在来源透明度不足和解释性增强问题。</p>
+            <p class="report-source">报告资料：公开地图、地理定位与多源交叉验证材料。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-34-tankers">
+          <summary><span>06</span><strong>34 艘伊朗关联油轮穿越封锁线</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“From 13 to 21 April, the energy data firm Vortexa found that 34 Iran-linked tankers transited the U.S. blockade line in either direction.”</p><b>翻译</b><p>4 月 13 日至 21 日，Vortexa 发现 34 艘伊朗关联油轮双向穿越美国封锁线。</p></div>
+            <p><b>核查过程：</b>《Financial Times》与 Reuters 等报道可对这一 Vortexa 数字形成交叉印证，数据本身基本可信。问题在于，原始 AIS 轨迹、伊朗关联船舶的识别标准与统计方法没有向公众公开，普通读者无法自行复核。</p>
+            <div class="report-visuals report-visuals-two" role="group" aria-label="34艘油轮核查材料">
+              <figure class="report-visual"><img src="image/crisis-report/image14.png" alt="关于34艘油轮穿越封锁线的报道截图"><figcaption>资料：“34 艘油轮”报道材料。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>数据基本可信，但可视化的数据透明度不足；建议补充 Vortexa 报告编号、统计方法或数据获取方式。</p>
+            <p class="report-source">报告资料：Vortexa、Financial Times、Reuters。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-kharg">
+          <summary><span>07</span><strong>哈尔格岛卫星图与“正在装载的油轮”</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“Kharg Island in Iran. Most of Iran's oil is exported at Kharg Island, with this satellite image showing multiple tankers loading after the U.S. blockade began.”</p><b>翻译</b><p>伊朗大部分石油从哈尔格岛出口；这张卫星图显示封锁开始后多艘油轮正在装载。</p></div>
+            <p><b>核查过程：</b>Copernicus Sentinel-1 数据、地理定位与 MarineTraffic 港口信息可以确认图像地点与哈尔格岛基本一致，该地区也确为重要石油出口与油轮活动区。但雷达影像本身不足以独立确认虚线框内船只正处于“装载”状态，仍需 AIS 或商业航运数据库支撑。</p>
+            <div class="report-visuals report-visuals-two" role="group" aria-label="哈尔格岛卫星图核查材料">
+              <figure class="report-visual"><img src="image/crisis-report/image15.png" alt="Crisis Group 哈尔格岛卫星图"><figcaption>原文：哈尔格岛原始卫星图。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image16.png" alt="Copernicus 浏览器复刻图"><figcaption>资料：Copernicus 图像材料。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>图像来源与地理位置基本属实；“正在装载”的具体状态属于解释性判断，需辅助数据验证。</p>
+            <p class="report-source">报告资料：Copernicus Sentinel-1、MarineTraffic、公开地图资料。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-oil-chart">
+          <summary><span>08</span><strong>“Iran’s Oil on the Water”折线图</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>图表</b><p>“Iran’s Oil on the Water, in Millions of Barrels per Week”。图称 2026 年前几个月，伊朗海上石油量较 2016—2025 年平均水平翻倍。</p></div>
+            <p><b>核查过程：</b>图中 2026 年曲线约在 1.6 亿桶，显著高于十年平均线，核心趋势有一定数据支持。但纵轴从 6000 万桶开始且截断，会放大视觉差距；“doubled”未说明是同期均值、单周峰值或何种公式的比较；“Millions of Barrels per Week”也容易被读成周出口流量，而图形实际更接近某周处于运输或停泊状态的库存量。</p>
+            <p><b>报告修改建议：</b>使用从 0 开始的完整纵轴或明显断轴符号；标出“2026 年 1—4 月平均约 160 百万桶、2016—2025 同期平均约 70—75 百万桶、约 2.1 倍”等计算口径；增加历史高低范围或分位区间。</p>
+            <div class="report-visuals report-visuals-two" role="group" aria-label="海上石油量图表核查材料">
+              <figure class="report-visual"><img src="image/crisis-report/image17.png" alt="Crisis Group 伊朗海上石油量原始图表"><figcaption>原文：原始折线图。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image18.png" alt="修改后的伊朗海上石油量图表"><figcaption>修改图示：伊朗海上石油量图表。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>核心结论有数据支持，但纵轴截断、口径不清、历史波动缺失与方法不透明会强化视觉效果。</p>
+            <p class="report-source">报告资料：Vortexa 图表与说明。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-oil-stock">
+          <summary><span>09</span><strong>伊朗海上原油与凝析油库存规模</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“At least 160 million barrels … 30 to 60 million … within the U.S. blockade area, well over 120 million … outside it.”</p><b>翻译</b><p>截至 4 月底，至少 1.6 亿桶原油与凝析油在海上；约 3000 万至 6000 万桶在封锁区内，超过 1.2 亿桶在封锁区外。</p></div>
+            <p><b>核查过程：</b>Vortexa 估计约 1.6 亿桶在海上、约 1.3 亿桶在封锁区外；Kpler 估计约 1.84 亿桶、其中约 6000 万桶在波斯湾和阿曼湾、约 1.24 亿桶在封锁区外。原文是在综合两家商业机构估算，而非直接复述单一来源。</p>
+            <div class="report-visuals report-visuals-two" role="group" aria-label="伊朗海上原油库存核查材料">
+              <figure class="report-visual"><img src="image/crisis-report/image19.png" alt="伊朗海上原油库存估算文字材料"><figcaption>资料：库存估算相关材料。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>整体基本属实，但船舶清单、识别标准、区域划分与估算方法未完全公开，存在数据不确定性。建议并列不同机构估算，并说明误差范围。</p>
+            <p class="report-source">报告资料：Vortexa《Transit or no transit — that’s the question》、Kpler《US blockade: Iran starts feeling the heat》、Al-Monitor 与公开转引报道。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-seizures">
+          <summary><span>10</span><strong>美伊相互扣押船只</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>美国已“seized at least three Iran-linked ships”；伊朗于 4 月 22 日以快艇群登船并扣押两艘试图过海峡的船。</p><b>翻译</b><p>美伊双方先后对关联船舶采取扣押、拦截或登船行动。</p></div>
+            <p><b>核查过程：</b>公开报道确认美方扣押伊朗旗货船 M/V Touska，并对多艘关联油轮实施拦截、登船或截停；伊朗于 4 月 22 日在霍尔木兹扣押 MSC Francesca 与 Epaminondas，并向第三艘船开火。快艇细节有海事媒体与视频报道支撑，但比核心扣押事实更依赖转述。</p>
+            <p class="report-verdict"><b>报告结论：</b>总体基本属实；“seized”把 intercepted、halted、boarded 与 seized 混为一谈，措辞略强化。应列明具体船名、船型、时间和地点并区分行动类型。</p>
+            <p class="report-source">报告资料：Reuters、Al Jazeera、Stars and Stripes、CBS News、The Washington Post、CENTCOM、美国国防部、Seatrade Maritime。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-ankara">
+          <summary><span>11</span><strong>安卡拉的土耳其海峡收费，与伊朗标准比较</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“In 2024, more than 51,000 transits generated just under $230 million — hardly a lucrative toll, far below Iran’s proposed standard.”</p><b>翻译</b><p>2024 年超过 5.1 万次过境产生略低于 2.3 亿美元费用，这几乎不是丰厚通行费，远低于伊朗提出的标准。</p></div>
+            <p><b>核查过程：</b>安卡拉报告的 51058 艘缴费船、2.274 亿美元收入数据成立，但只适用于博斯普鲁斯和达达尼尔两条土耳其海峡。用这一 2024 年土耳其统计去比较 2026 年才出现的霍尔木兹收费设想，混合了无关的制度、地点和时间。</p>
+            <p class="report-verdict"><b>报告结论：</b>前半数据基本成立但未标注适用范围；“远低于伊朗标准”不准确，属于跨维度虚假对比，应删除。</p>
+            <p class="report-source">报告资料：土耳其《Straits Report 2024》、安卡拉交通统计与相关公开报道。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-photo">
+          <summary><span>12</span><strong>穆桑达姆照片版权与“通过海峡”标注</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原图标注</b><p>“一艘船只于 2026 年 5 月 22 日通过阿曼穆桑达姆的霍尔木兹海峡。路透社/特林格。”</p></div>
+            <p><b>核查过程：</b>报告通过反向图片检索与关键词溯源，发现该照片首发于 2026 年 5 月 22 日的 Breitbart，原图没有 Reuters 或 Tringer 署名，因此“路透社/特林格”版权标注不符。画面中的船舶牵拉缆绳、静止锚泊，也与“通过海峡”的描述不一致；5 月 22 日只能证明媒体发布日期，并不能证明拍摄日期。</p>
+            <div class="report-visuals report-visuals-two" role="group" aria-label="穆桑达姆照片溯源材料">
+              <figure class="report-visual"><img src="image/crisis-report/image11.jpeg" alt="报告中核查的穆桑达姆船舶照片"><figcaption>原文：待核查的船舶照片。</figcaption></figure>
+              <figure class="report-visual"><img src="image/crisis-report/image20.jpeg" alt="Breitbart 发布的船舶照片"><figcaption>资料：原图来源材料。</figcaption></figure>
+            </div>
+            <p class="report-verdict"><b>报告结论：</b>图片来源标注虚假，图注多处与画面客观事实不符。建议改为“2026 年 5 月 22 日 Breitbart 刊发霍尔木兹穆桑代姆沿岸锚泊船舶照片”。</p>
+            <p class="report-source">报告资料：Breitbart 原始页面与反向图片溯源材料。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-hypothesis">
+          <summary><span>13</span><strong>丹麦、直布罗陀、曼德海峡收费情景</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>设想油轮在丹麦海峡按货值、在直布罗陀按成本回收费、在曼德海峡按固定费用支付通行费。</p></div>
+            <p><b>核查过程：</b>报告依据《联合国海洋法公约》核对：丹麦、直布罗陀和曼德海峡均属天然国际通航海峡，沿岸国不能仅因货值或油价对过境船施加差异化惩罚性费用，只能收取引航、保洁等基础服务费用。原文属于情景推演，而非现实政策。</p>
+            <p class="report-verdict"><b>报告结论：</b>仅为理论假设，但若在二次传播中丢失前置条件，极易被误读为现行收费政策。应强化“情景推演”标识并说明缺乏国际法落地依据。</p>
+            <p class="report-source">报告资料：《联合国海洋法公约》、国际商会相关资料。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-inflation">
+          <summary><span>14</span><strong>“4 月通胀 67%，数百万人失业”</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“Inflation surged to 67% in April, with millions unemployed.”</p><b>翻译</b><p>危机已经开始：4 月通胀飙升至 67%，数百万人失业。</p></div>
+            <p><b>核查过程：</b>报告所列伊朗统计中心、央行 2026 年 4 月资料显示，年度通胀为 53.7%—57.7%，月度环比通胀达到 67%。原句没有说明统计口径，易将极端短期数据误读为通常意义上的年度通胀。关于就业，UNDP 与本土经济学者的测算更接近“年内新增 350 万—450 万贫困人口、部分行业失去收入”，而非可核实的 4 月官方失业人数。</p>
+            <p class="report-verdict"><b>报告结论：</b>两项趋势判断基本成立，但前者容易产生误导，后者缺少权威定量数据。应标注月度口径，并将“数百万人失业”改为机构推演下的就业压力与收入不稳定。</p>
+            <p class="report-source">报告资料：伊朗统计资料、UNDP、世界银行与报告所列公开报道。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-grain">
+          <summary><span>15</span><strong>俄罗斯、哈萨克斯坦经里海和铁路向伊朗运粮</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>“In recent years, Russia and Kazakhstan have sent large volumes of grain to Iran as Caspian and rail traffic has grown.”</p><b>翻译</b><p>近年来，随着里海和铁路运输量增长，俄罗斯和哈萨克斯坦都向伊朗输送了大量粮食。</p></div>
+            <p><b>核查过程：</b>哈萨克斯坦铁路与哈通社资料显示，2023—2025 年经阿克套港与跨境铁路向伊朗运粮增长明显，2024/25 营销年度达 127 万吨，2025 年出口超 110 万吨。Rusagrotrans 等资料显示，2025/26 供应季俄罗斯向伊朗供应小麦、大麦、玉米合计近 400 万吨。南北国际运输走廊与跨里海多式联运的货运量也在增长。</p>
+            <p class="report-verdict"><b>报告结论：</b>“大量输送”基本成立；“里海和铁路运输量增长”基本无误。</p>
+            <p class="report-source">报告资料：哈萨克斯坦国家铁路、哈通社、Rusagrotrans、行业航运资料。</p>
+          </div>
+        </details>
+
+        <details class="crisis-case" id="case-cable">
+          <summary><span>16</span><strong>伊朗发布海底电缆地图并提出收费</strong><em>展开核查过程</em></summary>
+          <div class="crisis-case-body">
+            <div class="quote-block"><b>原文</b><p>伊朗发布一张展示海湾与全球连接的海底电缆地图，警告基础设施脆弱性并威胁征税。</p></div>
+            <p><b>核查过程：</b>报告援引 2026 年 4 月 22 日伊斯兰革命卫队关联的塔斯尼姆通讯社专题：其附有波斯湾与霍尔木兹海峡海底光缆分布图，标示 7 条跨海峡国际主干电缆与沿岸通信基础设施，并警告其脆弱性、提出主权通行费。5 月革命卫队发言人也重申收费主张。</p>
+            <p class="report-verdict"><b>报告结论：</b>该表述基本成立。</p>
+            <p class="report-source">报告资料：塔斯尼姆通讯社专题及报告所列相关公开报道。</p>
+          </div>
+        </details>
+      </section>
+    </main>
+  </div>
+  <script src="crisis-report-content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

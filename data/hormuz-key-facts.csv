@@ -1,0 +1,7 @@
+indicator,value,unit,period,source,note
+Strait narrowest width,39,km,static,Encyclopaedia Britannica,Geographic reference used in intro
+Global oil trade exposure,High,qualitative,2020s,EIA and IEA,Use latest annual figure before submission
+China oil import exposure,High,qualitative,2020s,UN Comtrade,Check latest annual import structure
+LNG shipping sensitivity,High,qualitative,2020s,IEA,Useful for Asia impact analysis
+Fertilizer trade sensitivity,Medium to high,qualitative,2020s,UN Comtrade,Needed for agriculture supply chain discussion
+War risk insurance response,Rises quickly,qualitative,event driven,Lloyd's List,Use latest incident timeline if available
